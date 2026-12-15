@@ -2,12 +2,6 @@
 <html lang="en">
 
 <head>
-  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-T1HG2XD614"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script> -->
     <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="/styles/output.css?ver=1.10">
@@ -20,7 +14,8 @@
   <link rel="icon" type="image/svg+xml" href="/images/fvt/favicon.svg">
   <link rel="apple-touch-icon" href="/images/fvt/apple-touch-icon.png">
 
-  <script src="/scripts/out.js" type="module"></script>
+  <script src="/scripts/analytics.js" type="module"></script>
+  <script src="/scripts/getDiscord.js" defer></script>
 
   <script src=" https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js "></script>
   <link href=" https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css " rel="stylesheet">
@@ -121,7 +116,7 @@
                 Invictus also delivered an outstanding all-round performance, finishing first in the Skills Challenge with the highest Driver Skills score (68), highest Programming Skills score (18), and highest combined Skills score (86). 
             </p>
             <p class="max-w-[40em]">
-                The competition produced exciting gameplay throughout the day, culminating in a tournament-high score of 186 points during the final qualification round. The full match results can be found <a href="https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-26-4409.html" target="_blank" class="text-fvt-orange hover:text-fvt-white underline">on the VEX Events website</a>.
+                The competition produced exciting gameplay throughout the day, culminating in a tournament-high score of 186 points during the final qualification round. The full match results can be found <a href="https://events.vex.com/robot-competitions/vex-robotics-competition/RE-V5RC-26-4409.html" data-track-event="vex_events_click" data-track-location="article" data-track-target="results" target="_blank" class="text-fvt-orange hover:text-fvt-white underline">on the VEX Events website</a>.
             </p>
             <div class="splide w-full max-w-[60em]">
                 <div class="splide__track">
@@ -168,12 +163,12 @@
                 </p>
                 <br>
                 <p>
-                    NVI aims to help students and entrepreneurs develop their ideas, and empower students to think innovatively. You can learn more about their work <a href="https://www.nviflinders.com.au/" target="_blank" class="text-fvt-orange hover:text-fvt-white underline">on their website</a>.
+                    NVI aims to help students and entrepreneurs develop their ideas, and empower students to think innovatively. You can learn more about their work <a href="https://www.nviflinders.com.au/" data-track-event="sponsor_click" data-track-location="article" data-track-target="nvi" target="_blank" class="text-fvt-orange hover:text-fvt-white underline">on their website</a>.
                 </p>
             </div>
             <span>
                 <div class="md:w-[15em] lg:max-w-[30em] flex items-center justify-center h-auto bg-white rounded-xl max-w-[15em]">
-                    <a href="https://www.nviflinders.com.au/" class="contents">
+                    <a href="https://www.nviflinders.com.au/" data-track-event="sponsor_click" data-track-location="article" data-track-target="nvi" class="contents">
                         <img src="/images/blog/2026/nvi-open/NVIOfficialStackedBlue.png" class="w-[80%]" alt="The Flinders New Venture Institute logo" >
                     </a>
                 </div>
@@ -186,10 +181,10 @@
             <p>
                 The Flinders NVI Open 2026 was also proudly supported by the City of Marion council, who provided funding and resources through their Community Event Fund to help make the day a success. Their community event grants are intended to support not-for-profits (which FVT proudly is) to deliver events that benefit the community, and the Flinders NVI Open was a perfect example of this. 
 
-                You can learn more about the City of Marion's work and their community event grants <a href="https://www.marion.sa.gov.au/services-we-offer/grants" target="_blank" class="text-fvt-orange hover:text-fvt-white underline">on their website</a>.
+                You can learn more about the City of Marion's work and their community event grants <a href="https://www.marion.sa.gov.au/services-we-offer/grants" data-track-event="sponsor_click" data-track-location="article" data-track-target="city_of_marion" target="_blank" class="text-fvt-orange hover:text-fvt-white underline">on their website</a>.
             </p>
             <span>
-                <a href="https://www.marion.sa.gov.au" class="contents">
+                <a href="https://www.marion.sa.gov.au" data-track-event="sponsor_click" data-track-location="article" data-track-target="city_of_marion" class="contents">
                     <img src="/images/blog/2026/nvi-open/CoM_Logo_POS_RGB.jpg" alt="The City of Marion logo" class="w-full md:w-auto max-w-[15em] rounded-xl ">
                 </a>
                 <!-- <p class="text-sm text-neutral-500 mt-2 lg:text-left text-center">Photo courtesy of <a href="https://fusa.edu.au" target="_blank" class="hover:text-fvt-orange underline">FUSA</a></p> -->
@@ -247,7 +242,7 @@
         <div class="flex gap-4 flex-col sm:flex-row font-medium text-base md:text-lg items-center">
         <div class="flex gap-4">
             <!-- Rubric -->
-            <a data-ga-rubric href="https://campus.hellorubric.com/?s=10670" target="_blank"
+            <a data-track-event="club_page_click" data-track-location="footer" href="https://campus.hellorubric.com/?s=10670" target="_blank"
             class="h-10 px-4 flex gap-2 items-center bg-neutral-900 rounded-xl  hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95 flex-nowrap whitespace-nowrap">
             <div>Club Page</div>
             <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 512 512" class="w-3">
@@ -257,7 +252,7 @@
             </a>
 
             <!-- RobotEvents -->
-            <a data-ga-robotevents href="https://www.robotevents.com/teams/VURC/FVT" target="_blank"
+            <a data-track-event="vex_events_click" data-track-location="footer" data-track-target="team" href="https://www.robotevents.com/teams/VURC/FVT" target="_blank"
             class="h-10 px-4 flex gap-2 items-center bg-neutral-900 rounded-xl  hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95 flex-nowrap whitespace-nowrap">
             <div>RobotEvents</div>
             <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 512 512" class="w-3">
@@ -269,7 +264,7 @@
 
         <div class="flex gap-4">
             <!-- Email (icon-only) -->
-            <a data-ga-mailto href="mailto:flindersvexteam@gmail.com"
+            <a data-track-event="email_click" data-track-location="footer" href="mailto:flindersvexteam@gmail.com"
             class="h-10 aspect-square p-2 flex gap-2 items-center bg-neutral-900 rounded-xl  hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95 ">
             <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24">
                 <path fill="currentColor"
@@ -278,7 +273,7 @@
             </a>
 
             <!-- Discord (icon-only) -->
-            <a data-ga-discord data-discord-invite href="/" target="_blank"
+            <a data-track-event="discord_click" data-track-location="footer" data-discord-invite target="_blank"
             class="h-10 p-2 flex gap-2 items-center bg-neutral-900 rounded-xl  hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                 <path fill="currentColor"
@@ -287,7 +282,7 @@
             </a>
 
             <!-- GitHub (icon-only) -->
-            <a data-ga-github href="https://github.com/flindersvex" target="_blank"
+            <a data-track-event="social_click" data-track-location="footer" data-track-target="github" href="https://github.com/flindersvex" target="_blank"
             class="h-10 p-2 flex gap-2 items-center aspect-square bg-neutral-900 rounded-xl hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95"><svg
                 xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24">
                 <path fill="currentColor"
@@ -296,7 +291,7 @@
             </a>
 
             <!-- Instagram (icon-only) -->
-            <a data-ga-instagram href="https://www.instagram.com/flindersvex/" target="_blank"
+            <a data-track-event="social_click" data-track-location="footer" data-track-target="instagram" href="https://www.instagram.com/flindersvex/" target="_blank"
             class="h-10 aspect-square p-2 flex gap-2 items-center bg-neutral-900 rounded-xl hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95"><svg
                 xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24">
                 <path fill="currentColor"
@@ -309,7 +304,7 @@
         <!-- <div
         class="flex gap-1 sm:hidden text-xs w-full justify-center items-center text-neutral-500 flex-nowrap whitespace-nowrap">
         <p>Header photo courtesy of</p>
-        <a data-ga-flashgordon
+        <a data-track-event="photo_credit_click" data-track-location="footer" data-track-target="flash_gordon"
             class="flex gap-1 items-center hover:text-neutral-300 transition-all active:scale-95 underline"
             href="https://flashgordonphotog.com.au/" target="_blank">
             <div>Flash Gordon Photography</div>

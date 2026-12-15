@@ -2,12 +2,6 @@
 <html lang="en">
 
 <head>
-  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-T1HG2XD614"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script> -->
     <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="/styles/output.css?ver=1.10">
@@ -20,7 +14,8 @@
   <link rel="icon" type="image/svg+xml" href="/images/fvt/favicon.svg">
   <link rel="apple-touch-icon" href="/images/fvt/apple-touch-icon.png">
 
-  <script src="/scripts/out.js" type="module"></script>
+  <script src="/scripts/analytics.js" type="module"></script>
+  <script src="/scripts/getDiscord.js" defer></script>
 
   <script src=" https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js "></script>
   <link href=" https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/css/splide.min.css " rel="stylesheet">
@@ -97,7 +92,7 @@
             With FVT setting up showcases in the New Venture Institute's brand-new Nucleus space at Bedford Park, the main Tonsley floor, and the Flinders City Campus the club was able to engage students across many disciplines: the club registered new members studying everything from archaeology to childhood education, as well as plenty from within our very own STEM programs!</p>
             <span>
                 <img src="/images/blog/2026/oweek-s1/tonsley-driving-3.jpg" alt="" class="w-full md:w-auto max-w-[30em] rounded-xl ">
-                <p class="text-sm text-neutral-500 mt-2 lg:text-right text-center">Photo courtesy of <a href="https://fusa.edu.au" target="_blank" class="hover:text-fvt-orange underline">FUSA</a></p>
+                <p class="text-sm text-neutral-500 mt-2 lg:text-right text-center">Photo courtesy of <a href="https://fusa.edu.au" data-track-event="photo_credit_click" data-track-location="article" data-track-target="fusa" target="_blank" class="hover:text-fvt-orange underline">FUSA</a></p>
             </span>
         </section>
 
@@ -111,7 +106,7 @@
             </p>
             <span>
                 <img src="/images/blog/2026/oweek-s1/city-stall-2.jpg" alt="" class="w-full md:w-auto max-w-[30em] rounded-xl ">
-                <p class="text-sm text-neutral-500 mt-2 lg:text-left text-center">Photo courtesy of <a href="https://fusa.edu.au" target="_blank" class="hover:text-fvt-orange underline">FUSA</a></p>
+                <p class="text-sm text-neutral-500 mt-2 lg:text-left text-center">Photo courtesy of <a href="https://fusa.edu.au" data-track-event="photo_credit_click" data-track-location="article" data-track-target="fusa" target="_blank" class="hover:text-fvt-orange underline">FUSA</a></p>
             </span>
         </section>
 
@@ -182,7 +177,7 @@
         <div class="flex gap-4 flex-col sm:flex-row font-medium text-base md:text-lg items-center">
         <div class="flex gap-4">
             <!-- Rubric -->
-            <a data-ga-rubric href="https://campus.hellorubric.com/?s=10670" target="_blank"
+            <a data-track-event="club_page_click" data-track-location="footer" href="https://campus.hellorubric.com/?s=10670" target="_blank"
             class="h-10 px-4 flex gap-2 items-center bg-neutral-900 rounded-xl  hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95 flex-nowrap whitespace-nowrap">
             <div>Club Page</div>
             <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 512 512" class="w-3">
@@ -192,7 +187,7 @@
             </a>
 
             <!-- RobotEvents -->
-            <a data-ga-robotevents href="https://www.robotevents.com/teams/VURC/FVT" target="_blank"
+            <a data-track-event="vex_events_click" data-track-location="footer" data-track-target="team" href="https://www.robotevents.com/teams/VURC/FVT" target="_blank"
             class="h-10 px-4 flex gap-2 items-center bg-neutral-900 rounded-xl  hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95 flex-nowrap whitespace-nowrap">
             <div>RobotEvents</div>
             <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 512 512" class="w-3">
@@ -204,7 +199,7 @@
 
         <div class="flex gap-4">
             <!-- Email (icon-only) -->
-            <a data-ga-mailto href="mailto:flindersvexteam@gmail.com"
+            <a data-track-event="email_click" data-track-location="footer" href="mailto:flindersvexteam@gmail.com"
             class="h-10 aspect-square p-2 flex gap-2 items-center bg-neutral-900 rounded-xl  hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95 ">
             <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24">
                 <path fill="currentColor"
@@ -213,7 +208,7 @@
             </a>
 
             <!-- Discord (icon-only) -->
-            <a data-ga-discord data-discord-invite href="/" target="_blank"
+            <a data-track-event="discord_click" data-track-location="footer" data-discord-invite target="_blank"
             class="h-10 p-2 flex gap-2 items-center bg-neutral-900 rounded-xl  hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95">
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
                 <path fill="currentColor"
@@ -222,7 +217,7 @@
             </a>
 
             <!-- GitHub (icon-only) -->
-            <a data-ga-github href="https://github.com/flindersvex" target="_blank"
+            <a data-track-event="social_click" data-track-location="footer" data-track-target="github" href="https://github.com/flindersvex" target="_blank"
             class="h-10 p-2 flex gap-2 items-center aspect-square bg-neutral-900 rounded-xl hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95"><svg
                 xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24">
                 <path fill="currentColor"
@@ -231,7 +226,7 @@
             </a>
 
             <!-- Instagram (icon-only) -->
-            <a data-ga-instagram href="https://www.instagram.com/flindersvex/" target="_blank"
+            <a data-track-event="social_click" data-track-location="footer" data-track-target="instagram" href="https://www.instagram.com/flindersvex/" target="_blank"
             class="h-10 aspect-square p-2 flex gap-2 items-center bg-neutral-900 rounded-xl hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95"><svg
                 xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24">
                 <path fill="currentColor"
@@ -244,7 +239,7 @@
         <!-- <div
         class="flex gap-1 sm:hidden text-xs w-full justify-center items-center text-neutral-500 flex-nowrap whitespace-nowrap">
         <p>Header photo courtesy of</p>
-        <a data-ga-flashgordon
+        <a data-track-event="photo_credit_click" data-track-location="footer" data-track-target="flash_gordon"
             class="flex gap-1 items-center hover:text-neutral-300 transition-all active:scale-95 underline"
             href="https://flashgordonphotog.com.au/" target="_blank">
             <div>Flash Gordon Photography</div>
