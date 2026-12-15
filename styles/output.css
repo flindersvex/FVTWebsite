@@ -653,8 +653,8 @@
     }
     background-image: linear-gradient(var(--tw-gradient-stops));
   }
-  .bg-\[url\(\'\/images\/front-page\/field\.jpeg\'\)\] {
-    background-image: url('/images/front-page/field.jpeg');
+  .bg-\[url\(\'\/images\/front-page\/field\.avif\'\)\] {
+    background-image: url('/images/front-page/field.avif');
   }
   .from-neutral-900 {
     --tw-gradient-from: var(--color-neutral-900);
