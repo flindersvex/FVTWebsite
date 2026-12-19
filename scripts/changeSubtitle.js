@@ -1,13 +1,8 @@
-const element = document.getElementById("changingSubtitle")
+const subtitle = document.getElementById("changingSubtitle");
+const words = ["first", "only", "best"];
+let wordIndex = 0;
 
-const words = ["first", "only", "best"]
-index = 0
-
-element.addEventListener("click", () => {
-    index += 1
-    console.log(index)
-    if (index == (words.length)) {
-        index = 0
-    }
-    element.innerText = words[index]
-})
+subtitle.addEventListener("click", () => {
+  wordIndex = (wordIndex + 1) % words.length;
+  subtitle.textContent = words[wordIndex];
+});

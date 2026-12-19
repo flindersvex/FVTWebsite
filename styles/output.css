@@ -1346,6 +1346,11 @@
       gap: calc(var(--spacing) * 8);
     }
   }
+  .md\:gap-24 {
+    @media (width >= 48rem) {
+      gap: calc(var(--spacing) * 24);
+    }
+  }
   .md\:via-55\% {
     @media (width >= 48rem) {
       --tw-gradient-via-position: 55%;
@@ -1531,6 +1536,11 @@
   .lg\:gap-8 {
     @media (width >= 64rem) {
       gap: calc(var(--spacing) * 8);
+    }
+  }
+  .lg\:gap-12 {
+    @media (width >= 64rem) {
+      gap: calc(var(--spacing) * 12);
     }
   }
   .lg\:gap-x-16 {
