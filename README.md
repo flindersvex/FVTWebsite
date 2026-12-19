@@ -28,6 +28,7 @@ Flinders VEX Robotics Team public facing website. Contains information on how to
 | Discord | `discord_click` | — |
 | GitHub | `social_click` | `github` |
 | Instagram | `social_click` | `instagram` |
+| LinkedIn | `social_click` | `linkedin` |
 
 ### Team Blog
 
@@ -45,14 +46,3 @@ Flinders VEX Robotics Team public facing website. Contains information on how to
 | Flinders NVI Open | City of Marion grants link and logo | `sponsor_click` | `city_of_marion` |
 | Both articles | Join today! | `join_click` | — |
 | Both articles | Team Blog | `blog_click` | `all_blogs` |
-
-### Roadmap
-
-#### Blog
-- [ ] Previous event cards turn into hyperlinks to more detailed pages per event
-- [ ] These include more media from the event, a longer description, details about any sponsors or partners, etc.
-- [ ] Each page uses a standard template for easy editing.
-- [ ] Component system for events on main page?
-
-#### About Us Section
-- [ ] We need a dedicated section (Likely under the "Want to join" section) to go into more detail about who we actually are

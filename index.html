@@ -4,7 +4,7 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<link rel="stylesheet" href="./styles/output.css?ver=1.10">
+	<link rel="stylesheet" href="./styles/output.css?ver=1.15">
 
 	<link rel="preload" href="./fonts/figtree.css" as="style" type="text/css">
 	<link rel="preload" href="./fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous">
@@ -39,7 +39,8 @@
 				"https://events.vex.com/teams/VURC/FVT",
 				"https://campus.hellorubric.com/?s=10670",
 				"https://github.com/flindersvex",
-				"https://www.instagram.com/flindersvex/"
+				"https://www.instagram.com/flindersvex/",
+				"https://www.linkedin.com/company/flindersvex"
 			]
 		}
 	}
@@ -108,12 +109,37 @@
 
 	<!-- MAIN CONTENT -->
 	<main
-		class="flex flex-col gap-18 pd:gap-24 pb-24 px-4 lg:px-12 xl:px-40 2xl:px-60 py-4 items-center max-w-480 2xl:mx-auto">
+		class="flex flex-col gap-18 md:gap-24 pb-24 px-4 lg:px-12 xl:px-40 2xl:px-60 py-4 items-center max-w-480 2xl:mx-auto">
+
+		<section id="about" aria-labelledby="about-title" class="grid md:grid-cols-2 items-center gap-6 lg:gap-12 w-full max-w-[60em]">
+			<div class="flex flex-col gap-4">
+				<h2 id="about-title" class="text-3xl md:text-4xl font-bold tracking-tight">About us</h2>
+				<p class="text-neutral-300 md:text-lg">
+					We're a team of Flinders University students based at Tonsley. Each season, the
+					<a href="https://www.youtube.com/watch?v=68NxYIAzbkY" target="_blank" rel="noopener"
+						class="text-fvt-orange font-semibold underline hover:text-fvt-white transition-colors">VEX U Robotics Competition</a>
+					challenges us to design, build and program robots for a new game.
+				</p>
+				<p class="text-neutral-300 md:text-lg">
+					Throughout the year, we run demos on campus and host competitions for local schools.
+					Then it's our turn to compete at Nationals, where we face university teams from across
+					Australia for a spot at the VEX Robotics World Championship.
+				</p>
+				<p class="text-neutral-300 md:text-lg">
+					What you build at our workshops is up to you. You could design a claw in CAD,
+					wire up the motors or program a robot to drive itself. Bring your own project
+					along or help us build our next competition robot!
+				</p>
+			</div>
+			<img src="/images/blog/2026/nvi-open/team-volunteers.avif" width="1600" height="1200" loading="lazy"
+				alt="Flinders VEX Team volunteers with two robots at the 2026 Flinders NVI Open."
+				class="w-full rounded-3xl">
+		</section>
 
 		<!-- RUBRIC + DISCORD -->
 		<section id="join" class="flex flex-col gap-6 items-center lg:mx-40">
 			<h2 class="text-3xl md:text-4xl font-bold tracking-tight">Interested in joining?</h2>
-			<p class="text-center text-base md:text-lg">We're always looking for new members, and welcome students of
+			<p class="text-center text-neutral-300 text-base md:text-lg">We're always looking for new members, and welcome students of
 				<span class="text-fvt-orange">any experience level</span>. No
 				matter your background, degree, or interests, if you're passionate about robotics and eager to learn, we
 				welcome
@@ -140,14 +166,13 @@
 		<section class="flex flex-col lg:flex-row gap-8 items-center w-full">
 			<div class="flex flex-col gap-4 shrink-0 basis-1/3">
 				<h2 class="text-3xl md:text-4xl font-bold tracking-tight">Upcoming Events</h2>
-				<p class="text-base md:text-lg">
+				<p class="text-neutral-300 text-base md:text-lg">
 					We're always planning something new.
 					Check out our upcoming events on this shared calendar, and if you're interested, add them to yours!
 				</p>
-				<p class="text-base md:text-lg">
+				<p class="text-neutral-300 text-base md:text-lg">
 					Anyone is welcome to attend our team workshops in rooms T1-2.22 and T1-4.19 at Tonsley.
 				</p>
-				<!-- <p class="text-base md:text-lg">Anyone is welcome to attend our team workshops in room T1-2.22 at Tonsley.</p> -->
 				<div class="flex flex-col gap-2 sm:gap-4">
 					<a href="https://www.flinders.edu.au/content/dam/documents/campus/maps/tonsley-maps.pdf"
 						target="_blank" data-track-event="map_click" data-track-location="calendar"
@@ -160,12 +185,6 @@
 								stroke-width="2"
 								d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.877a2 2 0 0 0 1.94-1.515L22 17" />
 						</svg>
-
-						<!-- Outgoing link icon-->
-						<!-- <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 512 512" class="w-3"> -->
-						<!-- <path fill="currentColor" 
-                d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h82.7L201.3 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3V192c0 17.7 14.3 32 32 32s32-14.3 32-32V32c0-17.7-14.3-32-32-32zM80 96c-44.2 0-80 35.8-80 80v256c0 44.2 35.8 80 80 80h256c44.2 0 80-35.8 80-80v-80c0-17.7-14.3-32-32-32s-32 14.3-32 32v80c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V176c0-8.8 7.2-16 16-16h80c17.7 0 32-14.3 32-32s-14.3-32-32-32z" />
-              </svg> -->
 					</a>
 					<p class="text-sm text-neutral-500 text-center sm:text-left">
 						Floor 2, T1-2.22 &ndash; 'Flinders Innovation Centre' <br> Floor 4, T1-4.19 &ndash; 'AI and
@@ -174,7 +193,8 @@
 				</div>
 			</div>
 			<div class="w-full h-80 xl:h-160 relative">
-				<iframe class="rounded-2xl xl:rounded-3xl w-full h-full z-10"
+				<iframe title="Flinders VEX Team events and workshops" loading="lazy"
+					class="rounded-2xl xl:rounded-3xl w-full h-full z-10"
 					src="https://calendar.google.com/calendar/embed?height=600&wkst=2&ctz=Australia%2FAdelaide&hl=en_GB&mode=AGENDA&showCalendars=0&showPrint=0&showTz=0&showNav=0&src=YmRjMWYyMWFiZmVjODRhYjlmY2NlZGU2M2Q5NzY2OTI0MjliZDMyMDA4NWU5ODJiZDY4YTVlNzQxM2IzNThmYkBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&src=ZDFhYjY1MDZmYWVmOTVjNDZiZGE3MWNlN2I2NTdlMDc3MzJkYmQyYWU3ODIzYzkyNDRkOWRiMzc1ZGFlMTU3NEBncm91cC5jYWxlbmRhci5nb29nbGUuY29t&color=%23e4c441&color=%23ff9400"
 					style="border-width:0" frameborder="0" scrolling="no"></iframe>
 				<div
@@ -188,28 +208,24 @@
 
 		<!-- Blog -->
 		<section class="flex flex-col gap-6 items-center">
-			<h3 class="text-3xl md:text-4xl font-bold">
-				Check out our blog!
-			</h3>
+			<h2 class="text-3xl md:text-4xl font-bold tracking-tight">Check out our blog!</h2>
 			
-			<p class="md:text-lg text-center lg:w-5/8 px-8">
+			<p class="text-neutral-300 md:text-lg text-center lg:w-5/8 px-8">
 				Our own team members have written about the events we put on and attend. Check out our blog for photos
 				and more information about what we get up to!
 			</p>
 			
 			<a href="/blog/" data-track-event="blog_click" data-track-location="blog" data-track-target="all_blogs"
-				class="select-none text-neutral-50 h-10 px-4 flex items-center bg-neutral-900 rounded-xl  hover:bg-orange-950 transition-all active:scale-95 font-semibold border border-neutral-500 hover:border-fvt-orange">
+				class="select-none text-neutral-50 h-10 px-4 flex items-center gap-2 bg-neutral-900 rounded-xl hover:bg-orange-950 transition-all active:scale-95 font-semibold border border-neutral-500 hover:border-fvt-orange">
 				<span>See all articles</span>
-				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="1.5em" height="1.5em" viewBox="0 0 24 24">
-					<path d="M0 0h24v24H0z" fill="none" />
-					<path fill="currentColor"
-						d="M13.47 8.53a.75.75 0 0 1 1.06-1.06l4 4a.75.75 0 0 1 0 1.06l-4 4a.75.75 0 1 1-1.06-1.06l2.72-2.72H6.5a.75.75 0 0 1 0-1.5h9.69z" />
+				<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+					<path d="M4 12h16m-7-7 7 7-7 7"/>
 				</svg>
 			</a>
 
 			<div class="grid grid-cols-1 md:grid-cols-2 w-full max-w-[60em] gap-6">
 				<a href="/blog/nvi-open-2026/" data-track-event="blog_click" data-track-location="blog" data-track-target="nvi_open_2026" aria-labelledby="nvi-open-title"
-					class="flex flex-col overflow-hidden rounded-3xl border border-neutral-700 bg-neutral-900 transition-all hover:border-fvt-orange">
+					class="group flex flex-col overflow-hidden rounded-3xl border border-neutral-700 bg-neutral-900 transition-all hover:border-fvt-orange">
 					<img src="./images/front-page/nvi-open-2026.avif"
 						alt="Students competing around the VEX Robotics field at the Flinders NVI Open."
 						width="1280" height="963" loading="lazy" class="w-full h-auto object-cover" style="aspect-ratio: 4 / 3">
@@ -218,17 +234,22 @@
 							<span class="rounded-full bg-fvt-orange/10 text-fvt-orange px-3 py-1 font-semibold">Competition</span>
 							<time datetime="2026-07-23" class="text-neutral-400">23 July 2026</time>
 						</div>
-						<h4 id="nvi-open-title" class="text-2xl md:text-3xl font-bold tracking-tight">Flinders NVI Open</h4>
+						<h3 id="nvi-open-title" class="text-2xl md:text-3xl font-bold tracking-tight">Flinders NVI Open</h3>
 						<p class="grow text-neutral-300">
 							We hosted 13 teams from eight South Australian schools for the first VEX Robotics qualifier of the 2026–27 season.
 						</p>
-						<span class="flex items-center gap-2 font-semibold text-fvt-orange">
-							Read the recap <span aria-hidden="true">→</span>
+						<span class="flex items-center justify-between gap-2 font-semibold text-fvt-orange">
+							Read the recap
+							<span class="flex items-center justify-center size-9 md:size-11 rounded-full border border-neutral-700 text-fvt-orange group-hover:border-fvt-orange group-hover:bg-fvt-orange/10 transition-colors">
+								<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M4 12h16m-7-7 7 7-7 7"/>
+								</svg>
+							</span>
 						</span>
 					</div>
 				</a>
 				<a href="/blog/oweek-s1-2026/" data-track-event="blog_click" data-track-location="blog" data-track-target="oweek_s1_2026" aria-labelledby="oweek-s1-title"
-					class="flex flex-col overflow-hidden rounded-3xl border border-neutral-700 bg-neutral-900 transition-all hover:border-fvt-orange">
+					class="group flex flex-col overflow-hidden rounded-3xl border border-neutral-700 bg-neutral-900 transition-all hover:border-fvt-orange">
 					<img src="./images/front-page/oweek-s1-2026.avif"
 						alt="Students gathered around the robotics field at our Bedford Park O’Week showcase."
 						width="1280" height="960" loading="lazy" class="w-full h-auto">
@@ -237,12 +258,17 @@
 							<span class="rounded-full bg-fvt-orange/10 text-fvt-orange px-3 py-1 font-semibold">Campus life</span>
 							<span class="text-neutral-400"><time datetime="2026-02-23">23</time>–<time datetime="2026-02-26">26 February 2026</time></span>
 						</div>
-						<h4 id="oweek-s1-title" class="text-2xl md:text-3xl font-bold tracking-tight">O’Week S1 2026</h4>
+						<h3 id="oweek-s1-title" class="text-2xl md:text-3xl font-bold tracking-tight">O’Week S1 2026</h3>
 						<p class="grow text-neutral-300">
 							We took our robots to three Flinders campuses, challenged students to friendly matches and welcomed over 20 new members.
 						</p>
-						<span class="flex items-center gap-2 font-semibold text-fvt-orange">
-							Read the recap <span aria-hidden="true">→</span>
+						<span class="flex items-center justify-between gap-2 font-semibold text-fvt-orange">
+							Read the recap
+							<span class="flex items-center justify-center size-9 md:size-11 rounded-full border border-neutral-700 text-fvt-orange group-hover:border-fvt-orange group-hover:bg-fvt-orange/10 transition-colors">
+								<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+									<path d="M4 12h16m-7-7 7 7-7 7"/>
+								</svg>
+							</span>
 						</span>
 					</div>
 				</a>
@@ -367,7 +393,7 @@
 				</a>
 			</div>
 
-			<div class="flex gap-4">
+			<div class="flex gap-3 sm:gap-4">
 				<!-- Email (icon-only) -->
 				<a aria-label="Email the Flinders VEX Team" data-track-event="email_click" data-track-location="footer" href="mailto:fvt@flinders.edu.au"
 					class="h-10 aspect-square p-2 flex gap-2 items-center bg-neutral-900 rounded-xl  hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95 ">
@@ -401,6 +427,16 @@
 						xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 24 24">
 						<path fill="currentColor"
 							d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4zm9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8A1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5a5 5 0 0 1-5 5a5 5 0 0 1-5-5a5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3a3 3 0 0 0 3 3a3 3 0 0 0 3-3a3 3 0 0 0-3-3" />
+					</svg>
+				</a>
+
+				<!-- LinkedIn (icon-only) -->
+				<a aria-label="Visit the Flinders VEX Team on LinkedIn" data-track-event="social_click" data-track-location="footer" data-track-target="linkedin" href="https://www.linkedin.com/company/flindersvex" target="_blank" rel="noopener"
+					class="h-10 aspect-square p-2 flex items-center bg-neutral-900 rounded-xl hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95">
+					<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="-1.2 -1.2 26.4 26.4">
+						<path d="M0 0h24v24H0z" fill="none" />
+						<path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd"
+							d="M1 2.838A1.84 1.84 0 0 1 2.838 1H21.16A1.837 1.837 0 0 1 23 2.838V21.16A1.84 1.84 0 0 1 21.161 23H2.838A1.84 1.84 0 0 1 1 21.161zm8.708 6.55h2.979v1.496c.43-.86 1.53-1.634 3.183-1.634c3.169 0 3.92 1.713 3.92 4.856v5.822h-3.207v-5.106c0-1.79-.43-2.8-1.522-2.8c-1.515 0-2.145 1.089-2.145 2.8v5.106H9.708zm-5.5 10.403h3.208V9.25H4.208zM7.875 5.812a2.063 2.063 0 1 1-4.125 0a2.063 2.063 0 0 1 4.125 0" />
 					</svg>
 				</a>
 			</div>

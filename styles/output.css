@@ -1346,6 +1346,11 @@
       gap: calc(var(--spacing) * 8);
     }
   }
+  .md\:gap-24 {
+    @media (width >= 48rem) {
+      gap: calc(var(--spacing) * 24);
+    }
+  }
   .md\:via-55\% {
     @media (width >= 48rem) {
       --tw-gradient-via-position: 55%;
@@ -1533,6 +1538,11 @@
       gap: calc(var(--spacing) * 8);
     }
   }
+  .lg\:gap-12 {
+    @media (width >= 64rem) {
+      gap: calc(var(--spacing) * 12);
+    }
+  }
   .lg\:gap-x-16 {
     @media (width >= 64rem) {
       column-gap: calc(var(--spacing) * 16);
@@ -1666,6 +1676,11 @@
       }
     }
   }
+  .min-\[68rem\]\:flex-row {
+    @media (width >= 68rem) {
+      flex-direction: row;
+    }
+  }
   .xl\:col-span-1 {
     @media (width >= 80rem) {
       grid-column: span 1 / span 1;
@@ -1742,6 +1757,14 @@
       --tw-scale-z: 95%;
       scale: var(--tw-scale-x) var(--tw-scale-y);
     }
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-group(root) {
+    animation-duration: 180ms;
   }
 }
 @property --tw-translate-x {
