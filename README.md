@@ -11,6 +11,7 @@ Flinders VEX Robotics Team public facing website. Contains information on how to
 | Rubric membership | `membership_click` | `join` | — |
 | Discord | `discord_click` | `join` | — |
 | Tonsley Map (PDF) | `map_click` | `calendar` | — |
+| See all articles | `blog_click` | `blog` | `all_blogs` |
 | Flinders NVI Open blog card | `blog_click` | `blog` | `nvi_open_2026` |
 | O'Week blog card | `blog_click` | `blog` | `oweek_s1_2026` |
 | NVI sponsor logo | `sponsor_click` | `sponsors` | `nvi` |
@@ -28,6 +29,13 @@ Flinders VEX Robotics Team public facing website. Contains information on how to
 | GitHub | `social_click` | `github` |
 | Instagram | `social_click` | `instagram` |
 
+### Team Blog
+
+| Button or link | Event | Location | Target |
+| --- | --- | --- | --- |
+| Flinders NVI Open blog card | `blog_click` | `all_blogs` | `nvi_open_2026` |
+| O'Week blog card | `blog_click` | `all_blogs` | `oweek_s1_2026` |
+
 ### Blog articles
 
 | Article | Button or link | Event | Target |
@@ -36,6 +44,7 @@ Flinders VEX Robotics Team public facing website. Contains information on how to
 | Flinders NVI Open | NVI website link and logo | `sponsor_click` | `nvi` |
 | Flinders NVI Open | City of Marion grants link and logo | `sponsor_click` | `city_of_marion` |
 | Both articles | Join today! | `join_click` | — |
+| Both articles | Team Blog | `blog_click` | `all_blogs` |
 
 ### Roadmap
 
