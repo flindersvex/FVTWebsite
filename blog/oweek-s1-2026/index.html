@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="/styles/output.css?ver=1.10">
+  <link rel="stylesheet" href="/styles/output.css?ver=1.13">
 
   <link rel="preload" href="/fonts/figtree.css" as="style" type="text/css">
   <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous">
@@ -75,6 +75,12 @@
         {
           "@type": "ListItem",
           "position": 2,
+          "name": "Team Blog",
+          "item": "https://www.flindersvex.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
           "name": "O'Week S1 2026",
           "item": "https://www.flindersvex.com/blog/oweek-s1-2026/"
         }
@@ -93,25 +99,37 @@
 </head>
 
 <body class="bg-neutral-950 text-neutral-50 font-[figtree] selection:bg-fvt-orange selection:text-neutral-900">
-    <header class="absolute top-0 left-0 right-0 overflow-hidden z-0">
-        <img fetchpriority="high" src="/images/blog/2026/oweek-s1/bedford-nucleus-3.avif" width="1920" height="1440" alt="O’Week visitors gather at the FVT robotics display in the Bedford Park Nucleus." class="w-full h-[20em] object-cover opacity-30">
-        <div class="absolute bottom-0 left-0 right-0 h-[50%] bg-linear-to-t from-neutral-950 to-transparent z-10"></div>
+    <header class="relative isolate">
+      <img src="/images/blog/2026/oweek-s1/bedford-nucleus-3.avif" width="1920" height="1440" alt="O’Week visitors gather at the FVT robotics display in the Bedford Park Nucleus." fetchpriority="high"
+        class="absolute inset-y-0 right-0 -z-10 h-full w-full object-cover opacity-55 md:w-2/3 md:mask-[linear-gradient(to_right,transparent,black_62%)]">
+      <div class="absolute inset-0 -z-10 bg-linear-to-b from-neutral-950/70 via-transparent via-35% to-neutral-950 to-90% md:via-55% md:to-100%"></div>
+
+      <div class="mx-auto max-w-[76rem] px-4 sm:px-5 md:w-11/12 md:px-0 lg:w-5/6 pt-5">
+        <nav aria-label="Main" class="flex items-center justify-between gap-2 text-sm sm:text-base">
+          <a href="/" class="flex items-center gap-2 font-bold tracking-tight sm:text-xl hover:text-fvt-orange transition-all active:scale-95">
+            <img src="/images/fvt/favicon.svg" alt="" class="size-8 sm:size-9">
+            Flinders VEX Team
+          </a>
+          <a href="/blog/" data-track-event="blog_click" data-track-location="article" data-track-target="all_blogs"
+            class="flex items-center gap-2 h-10 px-3 sm:px-4 font-semibold rounded-xl border border-neutral-500 bg-neutral-950/80 hover:border-fvt-orange hover:text-fvt-orange transition-all active:scale-95">
+            <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 12H4m7-7-7 7 7 7"/>
+            </svg>
+            Team Blog
+          </a>
+        </nav>
+
+        <div class="pt-28 pb-6 md:pt-20 md:pb-14">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl md:max-w-[55%] text-balance font-bold tracking-tighter">O’Week S1 2026</h1>
+          <div class="mt-4 flex flex-wrap items-center gap-3 text-sm md:text-base">
+            <span class="rounded-full bg-fvt-orange/10 text-fvt-orange px-3 py-1 font-semibold">Campus life</span>
+            <span class="text-neutral-300"><time datetime="2026-02-23">23</time>–<time datetime="2026-02-26">26 February 2026</time></span>
+          </div>
+        </div>
+      </div>
     </header>
 
-    <main class="relative pt-[16em] w-full items-center mx-auto py-16 px-8 lg:px-4 flex flex-col gap-8 z-30">
-        <!-- Heading -->
-        <section class="max-w-[40em] pb-10 flex w-full flex-col lg:flex-row justify-between items-center gap-8">
-            <div class="flex flex-col gap-2 text-center lg:text-left">
-                <h1 class="text-4xl font-bold tracking-tight">O'Week S1 2026</h1>
-                <p class="text-lg text-neutral-400">February 23-26, 2026</p>
-            </div>
-            <a href="/"
-                class="select-none text-neutral-50 h-10 px-4 flex items-center bg-neutral-900 rounded-xl  hover:bg-orange-950 transition-all active:scale-95 font-semibold border border-neutral-500 hover:border-fvt-orange">
-                <svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="currentColor" d="M11.03 8.53a.75.75 0 1 0-1.06-1.06l-4 4a.75.75 0 0 0 0 1.06l4 4a.75.75 0 1 0 1.06-1.06l-2.72-2.72H18a.75.75 0 0 0 0-1.5H8.31z"/></svg>
-                <div>Return to home</div>
-            </a>
-        </section>
-        
+    <main class="mx-auto max-w-[76rem] px-4 sm:px-5 md:w-11/12 md:px-0 lg:w-5/6 pt-7 pb-16 flex flex-col items-center gap-8">
         <!-- Text center -->
         <section class="max-w-[40em] w-full text-neutral-300 text-lg flex flex-col gap-4 text-justify">
             <!-- A brief introduction to O'Week 2026 -->
@@ -144,7 +162,7 @@
         </section>
 
         <!-- Gallery scroller -->
-        <section class="splide w-full max-w-[60em]">
+        <section class="splide w-full max-w-[60em] [&_button]:transition-transform [&_button:active]:scale-95">
             <div class="splide__track">
                 <ul class="splide__list">
                     <li class="splide__slide">
@@ -197,7 +215,7 @@
 
     <!-- FOOTER -->
     <footer
-        class="flex flex-col gap-6 lg:flex-row items-center justify-between bg-fvt-dark-grey border-neutral-900 border rounded-3xl py-4 my-4 mx-4 px-4 lg:mx-12 xl:mx-40 2xl:mx-60 select-none">
+        class="flex flex-col gap-6 lg:flex-row items-center justify-between bg-fvt-dark-grey border-neutral-900 border rounded-3xl py-4 my-4 mx-4 px-4 max-w-[76rem] md:mx-auto md:w-11/12 lg:w-5/6 select-none">
         <a href="/"
         class="flex gap-2 items-center hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95 h-10 px-4 rounded-xl flex-nowrap whitespace-nowrap">
         <img src="/images/fvt/favicon.svg"
