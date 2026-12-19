@@ -14,3 +14,13 @@
     --color-discord-blurple-dark: #464faa;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition {
+        navigation: auto;
+    }
+
+    ::view-transition-group(root) {
+        animation-duration: 180ms;
+    }
+}
+

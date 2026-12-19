@@ -28,6 +28,7 @@ Flinders VEX Robotics Team public facing website. Contains information on how to
 | Discord | `discord_click` | — |
 | GitHub | `social_click` | `github` |
 | Instagram | `social_click` | `instagram` |
+| LinkedIn | `social_click` | `linkedin` |
 
 ### Team Blog
 
