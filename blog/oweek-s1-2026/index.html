@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="/styles/output.css?ver=1.16">
+  <link rel="stylesheet" href="/styles/output.css?ver=1.17">
 
   <link rel="preload" href="/fonts/figtree.css" as="style" type="text/css">
   <link rel="preload" href="/fonts/figtree-latin.woff2" as="font" type="font/woff2" crossorigin="anonymous">
@@ -108,7 +108,7 @@
         class="absolute inset-y-0 right-0 -z-10 h-full w-full object-cover opacity-55 md:w-2/3 md:mask-[linear-gradient(to_right,transparent,black_62%)]">
       <div class="absolute inset-0 -z-10 bg-linear-to-b from-neutral-950/70 via-transparent via-35% to-neutral-950 to-90% md:via-55% md:to-100%"></div>
 
-      <div class="mx-auto max-w-[76rem] px-4 sm:px-5 md:w-11/12 md:px-0 lg:w-5/6 pt-5">
+      <div class="mx-auto max-w-304 px-4 sm:px-5 md:w-11/12 md:px-0 lg:w-5/6 pt-5">
         <nav aria-label="Main" class="flex items-center justify-between gap-2 text-sm sm:text-base">
           <a href="/" class="flex items-center gap-2 font-bold tracking-tight sm:text-xl hover:text-fvt-orange transition-all active:scale-95">
             <img src="/images/fvt/favicon.svg" alt="" class="size-8 sm:size-9">
@@ -133,23 +133,36 @@
       </div>
     </header>
 
-    <main class="mx-auto max-w-[76rem] px-4 sm:px-5 md:w-11/12 md:px-0 lg:w-5/6 pt-7 pb-16 flex flex-col items-center gap-8">
-        <p class="w-full max-w-[40em] text-lg leading-relaxed text-neutral-300">
-            In the weeks leading up to O’Week, we built two new robots for our Flinders University showcase.
-            After the 2025 VEX Australian National Championships, we were keen to put the controls
-            in the hands of students of all experience levels.
-        </p>
+    <main class="mx-auto max-w-304 px-4 sm:px-5 md:w-11/12 md:px-0 lg:w-5/6 pt-7 pb-16 flex flex-col items-center gap-8">
+        <div class="flex flex-col gap-4 w-full max-w-[40em] text-lg leading-relaxed text-neutral-300">
+            <p>
+                With the start of the new academic year comes the excitement of O'Week 2026, the biggest event
+                for new and continuing students at Flinders University to get involved with clubs and meet new
+                people!
+            </p>
+            <p>
+                The VEX Robotics Team had been hard at work in the leading weeks building two new robots for our
+                demo showcase, ready to demonstrate our skills and attract new members.
+            </p>
+        </div>
 
         <section class="grid lg:grid-cols-2 items-center gap-6 lg:gap-10 w-full max-w-[40em] lg:max-w-[60em] text-lg leading-relaxed text-neutral-300">
             <div class="flex flex-col gap-4">
                 <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-neutral-50">Taking the robots to three campuses</h2>
                 <p>
-                    We set up in the New Venture Institute’s new Nucleus space at Bedford Park,
-                    on the main floor at Tonsley and at Flinders City Campus.
+                    Fresh off our successes at the 2025 VEX Australian National Championships, we were excited
+                    to show off the bots and the game to the newest group of students.
                 </p>
                 <p>
-                    Students challenged our team to friendly matches, asked how the robots worked
-                    and found out how to get involved in the club.
+                    Our team members were on hand to answer questions, verse off against the public in some
+                    friendly matches, and help out new students looking to get involved in robotics.
+                </p>
+                <p>
+                    With FVT setting up showcases in the New Venture Institute's brand-new Nucleus space at
+                    Bedford Park, the main Tonsley floor, and the Flinders City Campus the club was able to
+                    engage students across many disciplines: the club registered new members studying everything
+                    from archaeology to childhood education, as well as plenty from within our very own STEM
+                    programs!
                 </p>
             </div>
             <figure>
@@ -163,12 +176,14 @@
             <div class="flex flex-col gap-4">
                 <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-neutral-50">Welcoming over 20 new members</h2>
                 <p>
-                    In just four days, more than 20 students joined the team. Our new members came from
-                    courses across STEM, archaeology and childhood education.
+                    Across four days and three locations the club engaged with a great number of students from
+                    all experience levels, and is very happy to announce we welcomed over 20 new members to the
+                    team in this O'Week alone, with more expected to join in the coming weeks!
                 </p>
                 <p>
-                    With a new game ahead of us, we’re excited to see what our new teammates
-                    bring to the 2026 season.
+                    With the new year comes new opportunities, and the team is excited to see what 2026 has in
+                    store for us. With a new game, new members, and new challenges, we are looking forward to
+                    another successful year of robotics at Flinders University.
                 </p>
             </div>
             <figure class="lg:order-first">
@@ -232,7 +247,7 @@
 
     <!-- FOOTER -->
     <footer
-        class="flex flex-col gap-6 min-[68rem]:flex-row items-center justify-between bg-fvt-dark-grey border-neutral-900 border rounded-3xl py-4 my-4 mx-4 px-4 max-w-[76rem] md:mx-auto md:w-11/12 lg:w-5/6 select-none">
+        class="flex flex-col gap-6 min-[68rem]:flex-row items-center justify-between bg-fvt-dark-grey border-neutral-900 border rounded-3xl py-4 my-4 mx-4 px-4 max-w-304 md:mx-auto md:w-11/12 lg:w-5/6 select-none">
         <a href="/"
         class="flex gap-2 items-center hover:text-fvt-orange hover:bg-orange-950 transition-all active:scale-95 h-10 px-4 rounded-xl flex-nowrap whitespace-nowrap">
         <img src="/images/fvt/favicon.svg"
@@ -313,6 +328,20 @@
             </a>
         </div>
         </div>
+
+        <!-- <div
+        class="flex gap-1 sm:hidden text-xs w-full justify-center items-center text-neutral-500 flex-nowrap whitespace-nowrap">
+        <p>Header photo courtesy of</p>
+        <a
+            class="flex gap-1 items-center hover:text-neutral-300 transition-all active:scale-95 underline"
+            href="https://flashgordonphotog.com.au/" target="_blank">
+            <div>Flash Gordon Photography</div>
+            <svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 512 512" class="h-2 w-auto">
+            <path fill="currentColor"
+                d="M320 0c-17.7 0-32 14.3-32 32s14.3 32 32 32h82.7L201.3 265.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L448 109.3V192c0 17.7 14.3 32 32 32s32-14.3 32-32V32c0-17.7-14.3-32-32-32zM80 96c-44.2 0-80 35.8-80 80v256c0 44.2 35.8 80 80 80h256c44.2 0 80-35.8 80-80v-80c0-17.7-14.3-32-32-32s-32 14.3-32 32v80c0 8.8-7.2 16-16 16H80c-8.8 0-16-7.2-16-16V176c0-8.8 7.2-16 16-16h80c17.7 0 32-14.3 32-32s-14.3-32-32-32z" />
+            </svg>
+        </a>
+        </div> -->
 
     </footer>
 </body>

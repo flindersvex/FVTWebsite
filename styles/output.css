@@ -454,6 +454,9 @@
   .max-w-7xl {
     max-width: var(--container-7xl);
   }
+  .max-w-304 {
+    max-width: calc(var(--spacing) * 304);
+  }
   .max-w-480 {
     max-width: calc(var(--spacing) * 480);
   }
@@ -471,9 +474,6 @@
   }
   .max-w-\[60em\] {
     max-width: 60em;
-  }
-  .max-w-\[76rem\] {
-    max-width: 76rem;
   }
   .max-w-xl {
     max-width: var(--container-xl);
